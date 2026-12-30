@@ -1,6 +1,6 @@
 # Material Dark Red Theme
 
-[![Build Status](https://www.travis-ci.org/home-assistant-community-themes/material-dark-red.svg?branch=master)](https://www.travis-ci.org/home-assistant-community-themes/material-dark-red)
+[![Lint](https://github.com/home-assistant-community-themes/material-dark-red/actions/workflows/lint.yml/badge.svg?branch=master)](https://github.com/home-assistant-community-themes/material-dark-red/actions/workflows/lint.yml)
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/custom-components/hacs)
 
 > The Material Dark Red Theme by 95gabor
